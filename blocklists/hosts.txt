@@ -1,5 +1,5 @@
-# DoH Ad Blocker - Generated on 2026-12-06T02:00:37.763844
-# Total domains: 1026040
+# DoH Ad Blocker - Generated on 2026-12-07T02:00:35.587828
+# Total domains: 1026037
 # Each domain has both IPv4 (0.0.0.0) and IPv6 (::) sinkhole entries
 
 0.0.0.0 0--0.info
@@ -39956,6 +39956,8 @@
 :: 1964js.com
 0.0.0.0 1964n8n.store
 :: 1964n8n.store
+0.0.0.0 196588-ipv4fdsmte.gr.global.aa-rt.sharepoint.com
+:: 196588-ipv4fdsmte.gr.global.aa-rt.sharepoint.com
 0.0.0.0 196607f320c90a86.com
 :: 196607f320c90a86.com
 0.0.0.0 196609-ipv4v6fdse.gr.global.aa-rt.sharepoint.com
@@ -327686,8 +327688,6 @@
 :: app-spectra.xyz
 0.0.0.0 app-spx6900.com
 :: app-spx6900.com
-0.0.0.0 app-static-1306115679.file.myqcloud.com
-:: app-static-1306115679.file.myqcloud.com
 0.0.0.0 app-static.eu.posthog.com
 :: app-static.eu.posthog.com
 0.0.0.0 app-statistics.puzzel.com
@@ -521986,6 +521986,8 @@
 :: collector.xhtotal.com
 0.0.0.0 collector.xhwide1.com
 :: collector.xhwide1.com
+0.0.0.0 collector1-eu-central.kama.gs
+:: collector1-eu-central.kama.gs
 0.0.0.0 collector1.xhamster.com
 :: collector1.xhamster.com
 0.0.0.0 collector2.xhamster.com
@@ -566744,8 +566746,6 @@
 :: d2zv5rkii46miq.cloudfront.net
 0.0.0.0 d2zzazjvlpgmgi.cloudfront.net
 :: d2zzazjvlpgmgi.cloudfront.net
-0.0.0.0 d3-36c34dc0877246a0b32c4f4e24be6ce8.ecs.us-east-1.on.aws
-:: d3-36c34dc0877246a0b32c4f4e24be6ce8.ecs.us-east-1.on.aws
 0.0.0.0 d3-umami.up.railway.app
 :: d3-umami.up.railway.app
 0.0.0.0 d3.adsplay.net
@@ -679048,8 +679048,6 @@
 :: elkarte.org
 0.0.0.0 elkayanfoundation.com
 :: elkayanfoundation.com
-0.0.0.0 elkdesa-prod-storage.s3.ap-southeast-1.amazonaws.com
-:: elkdesa-prod-storage.s3.ap-southeast-1.amazonaws.com
 0.0.0.0 elkdkwixhbawvi6imekb9q0gwh69w1768248587.uaid.vtwenty.com
 :: elkdkwixhbawvi6imekb9q0gwh69w1768248587.uaid.vtwenty.com
 0.0.0.0 elkeam.uwinhere.net
@@ -879182,8 +879180,6 @@
 :: huobi-usdt-nb3ck1.com
 0.0.0.0 huobi1.top
 :: huobi1.top
-0.0.0.0 huobicfg-1253283450.cos.ap-beijing.myqcloud.com
-:: huobicfg-1253283450.cos.ap-beijing.myqcloud.com
 0.0.0.0 huobie.online
 :: huobie.online
 0.0.0.0 huobiph.com
@@ -940114,8 +940110,6 @@
 :: jgvydhuo.icu
 0.0.0.0 jgvynalsokllu.space
 :: jgvynalsokllu.space
-0.0.0.0 jgw-dra-jos-dbankcloud-com-dra.appacc-region.dbankedge.cn
-:: jgw-dra-jos-dbankcloud-com-dra.appacc-region.dbankedge.cn
 0.0.0.0 jgw10.com
 :: jgw10.com
 0.0.0.0 jgwkzh-cdn-settings.appsflyersdk.com
@@ -1161388,10 +1161382,6 @@
 :: nlawnt.gurhan.com
 0.0.0.0 nlaylnalanlalnal.net
 :: nlaylnalanlalnal.net
-0.0.0.0 nlb-0oihvq70lz6v3c6vn7.ap-southeast-1.nlb.aliyuncsslbintl.com
-:: nlb-0oihvq70lz6v3c6vn7.ap-southeast-1.nlb.aliyuncsslbintl.com
-0.0.0.0 nlb-uo231cms7bji7g2doh.ap-southeast-1.nlb.aliyuncsslbintl.com
-:: nlb-uo231cms7bji7g2doh.ap-southeast-1.nlb.aliyuncsslbintl.com
 0.0.0.0 nlb-vhvlpepi34c8e0aa4x.ap-southeast-1.nlb.aliyuncsslbintl.com
 :: nlb-vhvlpepi34c8e0aa4x.ap-southeast-1.nlb.aliyuncsslbintl.com
 0.0.0.0 nlbcb.tees2urdoor.com
@@ -1196986,6 +1196976,8 @@
 :: ohtqmamilan.com
 0.0.0.0 ohttp-relay-safebrowsing-android.google.fastly-edge.com
 :: ohttp-relay-safebrowsing-android.google.fastly-edge.com
+0.0.0.0 ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
+:: ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
 0.0.0.0 ohttp.prod.via.google
 :: ohttp.prod.via.google
 0.0.0.0 ohtwiqwhxovjlqi8fcb.cfd
@@ -1396602,6 +1396594,8 @@
 :: sandbox-engagements.appsflyer.com
 0.0.0.0 sandbox-insight.bloblohub.com
 :: sandbox-insight.bloblohub.com
+0.0.0.0 sandbox-itunes-apple-com.v.aaplimg.com
+:: sandbox-itunes-apple-com.v.aaplimg.com
 0.0.0.0 sandbox-onerway.com
 :: sandbox-onerway.com
 0.0.0.0 sandbox.activity.browser.intl.miui.com
@@ -1407618,8 +1407612,6 @@
 :: sdks.stats-locations.com
 0.0.0.0 sdksaxnhxdzos.site
 :: sdksaxnhxdzos.site
-0.0.0.0 sdkserver-dra-op-dbankcloud-com-dra.region.dbankedge.cn
-:: sdkserver-dra-op-dbankcloud-com-dra.region.dbankedge.cn
 0.0.0.0 sdksm-sdksdm-dks.cfd
 :: sdksm-sdksdm-dks.cfd
 0.0.0.0 sdksp.video.qq.com
@@ -1432282,6 +1432274,8 @@
 :: sf16-telemetry-proxy-oci.tiktokcdn-us.com
 0.0.0.0 sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
 :: sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
+0.0.0.0 sf16-vod-license-multi.byteplusvod.com
+:: sf16-vod-license-multi.byteplusvod.com
 0.0.0.0 sf19.store
 :: sf19.store
 0.0.0.0 sf2723.com

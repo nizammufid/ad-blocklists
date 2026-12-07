@@ -1,5 +1,5 @@
-# DoH Ad Blocker - Generated on 2026-12-07T02:00:37.349821
-# Total domains: 1026037
+# DoH Ad Blocker - Generated on 2026-12-08T02:00:37.315778
+# Total domains: 1026036
 
 0--0.info
 0--4.com
@@ -19978,7 +19978,6 @@
 1964gmail.com
 1964js.com
 1964n8n.store
-196588-ipv4fdsmte.gr.global.aa-rt.sharepoint.com
 196607f320c90a86.com
 196609-ipv4v6fdse.gr.global.aa-rt.sharepoint.com
 19662b9141022.beer
@@ -172060,7 +172059,6 @@ assistancesosh.wixsite.com
 assistancetrack.changehealthcare.com
 assistanceverification.fr
 assistant-abonnement.fr
-assistant-dra-op-dbankcloud-cn-dra.appacc-region.dbankedge.cn
 assistant.femetrics.grammarly.io
 assistant.praiselimollc.com
 assistant1.store
@@ -225321,7 +225319,6 @@ c51cf981d3.top
 c51e79afdecb70af525cb1b5478c4d9e.net
 c51e879939.top
 c51f63fd1e9c42ff92f49a6c058bb9b8.fp.measure.office.com
-c51f9ff4-3e93-4138-ae77-b6eacdbc329b.frame.claudeusercontent.com
 c52-dm.optimove.net
 c52008a5e19bc826d9999c0fc71d9f75.icu
 c52051c264cabe8a0cf1fbfd70e72da9.com
@@ -260993,7 +260990,6 @@ collector.xhofficial.com
 collector.xhsocial.com
 collector.xhtotal.com
 collector.xhwide1.com
-collector1-eu-central.kama.gs
 collector1.xhamster.com
 collector2.xhamster.com
 collector2c.zhihuishu.com
@@ -308733,7 +308729,8 @@ direct.e-volution.ai
 direct.juiceadv.com
 direct.medicinehorizon.co.il
 direct.nid-auth.kro.kr
-direct.quic-core-proxy-gcpsg-v3.gcpsg.byteglb.com
+direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
+direct.quic-proxy-gcpsg-v3.gcpsg.byteglb.com
 direct.wuka.co.uk
 direct.xml.4armn.com
 direct2hr.click
@@ -438468,6 +438465,7 @@ huavai-phone.shop
 huawei-cisco.com
 huawei-eu.store
 huawei-hotel.com
+huawei-image-ads-cms.grab.com
 huawei-pl.shop
 huawei-pl.store
 huawei-service.xyz
@@ -568587,6 +568585,7 @@ n-live.xyz
 n-mobileoptimization.com
 n-oremote-fullservice.com
 n-payego.shop
+n-qtxujy5ygxa5gbfuppb4glzqgpwx4w5war5tani-0lu-script.googleusercontent.com
 n-remote-asoptimization.com
 n-remotejobsyte4u.com
 n-remotework-01.com
@@ -584898,6 +584897,7 @@ nppwqeyhasddh.space
 npqoicwxeatqd.website
 npr77casino.com
 npralww9lu0g7m8ylfyiabmrmssx31769848937.nuid.nmrodam.com
+nprd-t6-1595427723.ap-southeast-1.elb.amazonaws.com
 nprkvj.mall.sk
 nprnwlb.pa-cd.com
 nprodatapro.net
@@ -609494,6 +609494,7 @@ otpi0g-gcdsdk.appsflyersdk.com
 otpi0g-inapps.appsflyersdk.com
 otpi0g-launches.appsflyersdk.com
 otpi0g-pia.appsflyersdk.com
+otpi0g.cdn-settings.appsflyersdk.com
 otpindox5000.online
 otpljoausqoif.website
 otpn-defender.pro
@@ -698297,7 +698298,6 @@ sandbox-elq.keysight.com
 sandbox-elq.keysight.com.cn
 sandbox-engagements.appsflyer.com
 sandbox-insight.bloblohub.com
-sandbox-itunes-apple-com.v.aaplimg.com
 sandbox-onerway.com
 sandbox.activity.browser.intl.miui.com
 sandbox.adadapted.com
@@ -716137,7 +716137,6 @@ sf14g.com
 sf16-static.i18n-pglstatp.com
 sf16-telemetry-proxy-oci.tiktokcdn-us.com
 sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
-sf16-vod-license-multi.byteplusvod.com
 sf19.store
 sf2723.com
 sf3-be-pack.pglstatp-toutiao.com

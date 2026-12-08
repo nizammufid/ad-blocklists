@@ -1,5 +1,5 @@
-# DoH Ad Blocker - Generated on 2026-12-08T02:00:35.595141
-# Total domains: 1026036
+# DoH Ad Blocker - Generated on 2026-12-09T02:00:39.279701
+# Total domains: 1026034
 # Each domain has both IPv4 (0.0.0.0) and IPv6 (::) sinkhole entries
 
 0.0.0.0 0--0.info
@@ -521980,6 +521980,8 @@
 :: collector.xhtotal.com
 0.0.0.0 collector.xhwide1.com
 :: collector.xhwide1.com
+0.0.0.0 collector1-eu-central.kama.gs
+:: collector1-eu-central.kama.gs
 0.0.0.0 collector1.xhamster.com
 :: collector1.xhamster.com
 0.0.0.0 collector2.xhamster.com
@@ -569118,6 +569120,8 @@
 :: d4e59cb762f55beeaea9a14f2c72d68b.safeframe.googlesyndication.com
 0.0.0.0 d4e5cdb3234fb612.com
 :: d4e5cdb3234fb612.com
+0.0.0.0 d4e68052-c8f8-438c-91ac-484122bd11b0.ipv4.donutshield.net
+:: d4e68052-c8f8-438c-91ac-484122bd11b0.ipv4.donutshield.net
 0.0.0.0 d4e76fd81eaa5a90.com
 :: d4e76fd81eaa5a90.com
 0.0.0.0 d4e8d02bbefd1265.com
@@ -617458,10 +617462,6 @@
 :: direct.medicinehorizon.co.il
 0.0.0.0 direct.nid-auth.kro.kr
 :: direct.nid-auth.kro.kr
-0.0.0.0 direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
-:: direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
-0.0.0.0 direct.quic-proxy-gcpsg-v3.gcpsg.byteglb.com
-:: direct.quic-proxy-gcpsg-v3.gcpsg.byteglb.com
 0.0.0.0 direct.wuka.co.uk
 :: direct.wuka.co.uk
 0.0.0.0 direct.xml.4armn.com
@@ -876930,8 +876930,6 @@
 :: huawei-eu.store
 0.0.0.0 huawei-hotel.com
 :: huawei-hotel.com
-0.0.0.0 huawei-image-ads-cms.grab.com
-:: huawei-image-ads-cms.grab.com
 0.0.0.0 huawei-pl.shop
 :: huawei-pl.shop
 0.0.0.0 huawei-pl.store
@@ -1081668,6 +1081666,8 @@
 :: mediatext.com
 0.0.0.0 mediation-eberherr.de
 :: mediation-eberherr.de
+0.0.0.0 mediation-gab-normal-sg.capcutapi.com
+:: mediation-gab-normal-sg.capcutapi.com
 0.0.0.0 mediation-receiver.afafb.com
 :: mediation-receiver.afafb.com
 0.0.0.0 mediation-sg.pangle.io
@@ -1137170,8 +1137170,6 @@
 :: n-oremote-fullservice.com
 0.0.0.0 n-payego.shop
 :: n-payego.shop
-0.0.0.0 n-qtxujy5ygxa5gbfuppb4glzqgpwx4w5war5tani-0lu-script.googleusercontent.com
-:: n-qtxujy5ygxa5gbfuppb4glzqgpwx4w5war5tani-0lu-script.googleusercontent.com
 0.0.0.0 n-remote-asoptimization.com
 :: n-remote-asoptimization.com
 0.0.0.0 n-remotejobsyte4u.com
@@ -1154950,6 +1154948,8 @@
 :: nexus-stream.com
 0.0.0.0 nexus-track-ppr.dev.se.com
 :: nexus-track-ppr.dev.se.com
+0.0.0.0 nexus-websocket-a.intercom.io
+:: nexus-websocket-a.intercom.io
 0.0.0.0 nexus-yields.com
 :: nexus-yields.com
 0.0.0.0 nexus.ensighten.tiaa.org
@@ -1169794,8 +1169794,6 @@
 :: npr77casino.com
 0.0.0.0 npralww9lu0g7m8ylfyiabmrmssx31769848937.nuid.nmrodam.com
 :: npralww9lu0g7m8ylfyiabmrmssx31769848937.nuid.nmrodam.com
-0.0.0.0 nprd-t6-1595427723.ap-southeast-1.elb.amazonaws.com
-:: nprd-t6-1595427723.ap-southeast-1.elb.amazonaws.com
 0.0.0.0 nprkvj.mall.sk
 :: nprkvj.mall.sk
 0.0.0.0 nprnwlb.pa-cd.com
@@ -1196976,8 +1196974,6 @@
 :: ohtqmamilan.com
 0.0.0.0 ohttp-relay-safebrowsing-android.google.fastly-edge.com
 :: ohttp-relay-safebrowsing-android.google.fastly-edge.com
-0.0.0.0 ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
-:: ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
 0.0.0.0 ohttp.prod.via.google
 :: ohttp.prod.via.google
 0.0.0.0 ohtwiqwhxovjlqi8fcb.cfd
@@ -1218988,8 +1218984,6 @@
 :: otpi0g-launches.appsflyersdk.com
 0.0.0.0 otpi0g-pia.appsflyersdk.com
 :: otpi0g-pia.appsflyersdk.com
-0.0.0.0 otpi0g.cdn-settings.appsflyersdk.com
-:: otpi0g.cdn-settings.appsflyersdk.com
 0.0.0.0 otpindox5000.online
 :: otpindox5000.online
 0.0.0.0 otpljoausqoif.website
@@ -1432274,6 +1432268,8 @@
 :: sf16-telemetry-proxy-oci.tiktokcdn-us.com
 0.0.0.0 sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
 :: sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
+0.0.0.0 sf16-vod-license-multi.byteplusvod.com
+:: sf16-vod-license-multi.byteplusvod.com
 0.0.0.0 sf19.store
 :: sf19.store
 0.0.0.0 sf2723.com

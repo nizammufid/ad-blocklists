@@ -1,5 +1,5 @@
-# DoH Ad Blocker - Generated on 2026-12-08T02:00:37.315778
-# Total domains: 1026036
+# DoH Ad Blocker - Generated on 2026-12-09T02:00:41.647843
+# Total domains: 1026034
 
 0--0.info
 0--4.com
@@ -260990,6 +260990,7 @@ collector.xhofficial.com
 collector.xhsocial.com
 collector.xhtotal.com
 collector.xhwide1.com
+collector1-eu-central.kama.gs
 collector1.xhamster.com
 collector2.xhamster.com
 collector2c.zhihuishu.com
@@ -284559,6 +284560,7 @@ d4e33045c11011.beer
 d4e4b3a3aa2a305d.com
 d4e59cb762f55beeaea9a14f2c72d68b.safeframe.googlesyndication.com
 d4e5cdb3234fb612.com
+d4e68052-c8f8-438c-91ac-484122bd11b0.ipv4.donutshield.net
 d4e76fd81eaa5a90.com
 d4e8d02bbefd1265.com
 d4e8d84f58.top
@@ -308729,8 +308731,6 @@ direct.e-volution.ai
 direct.juiceadv.com
 direct.medicinehorizon.co.il
 direct.nid-auth.kro.kr
-direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
-direct.quic-proxy-gcpsg-v3.gcpsg.byteglb.com
 direct.wuka.co.uk
 direct.xml.4armn.com
 direct2hr.click
@@ -438465,7 +438465,6 @@ huavai-phone.shop
 huawei-cisco.com
 huawei-eu.store
 huawei-hotel.com
-huawei-image-ads-cms.grab.com
 huawei-pl.shop
 huawei-pl.store
 huawei-service.xyz
@@ -540834,6 +540833,7 @@ mediaterre.fr
 mediatescarf.com
 mediatext.com
 mediation-eberherr.de
+mediation-gab-normal-sg.capcutapi.com
 mediation-receiver.afafb.com
 mediation-sg.pangle.io
 mediation-sg2-log.pangle.io
@@ -568585,7 +568585,6 @@ n-live.xyz
 n-mobileoptimization.com
 n-oremote-fullservice.com
 n-payego.shop
-n-qtxujy5ygxa5gbfuppb4glzqgpwx4w5war5tani-0lu-script.googleusercontent.com
 n-remote-asoptimization.com
 n-remotejobsyte4u.com
 n-remotework-01.com
@@ -577475,6 +577474,7 @@ nexus-network.sale
 nexus-security-club.com
 nexus-stream.com
 nexus-track-ppr.dev.se.com
+nexus-websocket-a.intercom.io
 nexus-yields.com
 nexus.ensighten.tiaa.org
 nexus.gomule.com
@@ -584897,7 +584897,6 @@ nppwqeyhasddh.space
 npqoicwxeatqd.website
 npr77casino.com
 npralww9lu0g7m8ylfyiabmrmssx31769848937.nuid.nmrodam.com
-nprd-t6-1595427723.ap-southeast-1.elb.amazonaws.com
 nprkvj.mall.sk
 nprnwlb.pa-cd.com
 nprodatapro.net
@@ -598488,7 +598487,6 @@ ohtctjiuow.com
 ohtons.net
 ohtqmamilan.com
 ohttp-relay-safebrowsing-android.google.fastly-edge.com
-ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
 ohttp.prod.via.google
 ohtwiqwhxovjlqi8fcb.cfd
 ohuda.com
@@ -609494,7 +609492,6 @@ otpi0g-gcdsdk.appsflyersdk.com
 otpi0g-inapps.appsflyersdk.com
 otpi0g-launches.appsflyersdk.com
 otpi0g-pia.appsflyersdk.com
-otpi0g.cdn-settings.appsflyersdk.com
 otpindox5000.online
 otpljoausqoif.website
 otpn-defender.pro
@@ -716137,6 +716134,7 @@ sf14g.com
 sf16-static.i18n-pglstatp.com
 sf16-telemetry-proxy-oci.tiktokcdn-us.com
 sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
+sf16-vod-license-multi.byteplusvod.com
 sf19.store
 sf2723.com
 sf3-be-pack.pglstatp-toutiao.com

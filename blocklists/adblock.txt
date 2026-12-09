@@ -1,5 +1,5 @@
-! DoH Ad Blocker - Generated on 2026-12-09T02:00:43.331904
-! Total domains: 1026034
+! DoH Ad Blocker - Generated on 2026-12-10T02:00:42.262067
+! Total domains: 1026032
 
 ||0--0.info^
 ||0--4.com^
@@ -141381,6 +141381,7 @@
 ||ak679.cc^
 ||ak67ocpsrqlw.share.zrok.io^
 ||ak88pro.biz^
+||ak8s-prod-sg2-ext-nlb-ec63b86e2a9baf9f.elb.ap-southeast-1.amazonaws.com^
 ||ak9199.com^
 ||ak998.cc^
 ||aka-cdn-ns.adtech.de^
@@ -260990,7 +260991,6 @@
 ||collector.xhsocial.com^
 ||collector.xhtotal.com^
 ||collector.xhwide1.com^
-||collector1-eu-central.kama.gs^
 ||collector1.xhamster.com^
 ||collector2.xhamster.com^
 ||collector2c.zhihuishu.com^
@@ -284560,7 +284560,6 @@
 ||d4e4b3a3aa2a305d.com^
 ||d4e59cb762f55beeaea9a14f2c72d68b.safeframe.googlesyndication.com^
 ||d4e5cdb3234fb612.com^
-||d4e68052-c8f8-438c-91ac-484122bd11b0.ipv4.donutshield.net^
 ||d4e76fd81eaa5a90.com^
 ||d4e8d02bbefd1265.com^
 ||d4e8d84f58.top^
@@ -540833,7 +540832,6 @@
 ||mediatescarf.com^
 ||mediatext.com^
 ||mediation-eberherr.de^
-||mediation-gab-normal-sg.capcutapi.com^
 ||mediation-receiver.afafb.com^
 ||mediation-sg.pangle.io^
 ||mediation-sg2-log.pangle.io^
@@ -577474,7 +577472,6 @@
 ||nexus-security-club.com^
 ||nexus-stream.com^
 ||nexus-track-ppr.dev.se.com^
-||nexus-websocket-a.intercom.io^
 ||nexus-yields.com^
 ||nexus.ensighten.tiaa.org^
 ||nexus.gomule.com^
@@ -598487,6 +598484,7 @@
 ||ohtons.net^
 ||ohtqmamilan.com^
 ||ohttp-relay-safebrowsing-android.google.fastly-edge.com^
+||ohttp-relay-safebrowsing-chrome.google.fastly-edge.com^
 ||ohttp.prod.via.google^
 ||ohtwiqwhxovjlqi8fcb.cfd^
 ||ohuda.com^
@@ -612814,6 +612812,7 @@
 ||p16-ad-sg.ibyteimg.com^
 ||p16-ad-site-sign-sg.ibyteimg.com^
 ||p16-ad.byteoversea.com^
+||p16-search-fe-static.tiktokcdn-us.com^
 ||p16-tiktokcdn-com.akamaized.net.iberostar.com^
 ||p1611192-mobac01.tokyo.ocn.ne.jp^
 ||p16j.xyz^
@@ -716134,7 +716133,6 @@
 ||sf16-static.i18n-pglstatp.com^
 ||sf16-telemetry-proxy-oci.tiktokcdn-us.com^
 ||sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net^
-||sf16-vod-license-multi.byteplusvod.com^
 ||sf19.store^
 ||sf2723.com^
 ||sf3-be-pack.pglstatp-toutiao.com^

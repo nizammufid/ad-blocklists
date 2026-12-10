@@ -1,5 +1,5 @@
-# DoH Ad Blocker - Generated on 2026-12-10T02:00:38.803248
-# Total domains: 1026032
+# DoH Ad Blocker - Generated on 2026-12-11T02:00:55.778532
+# Total domains: 1026036
 # Each domain has both IPv4 (0.0.0.0) and IPv6 (::) sinkhole entries
 
 0.0.0.0 0--0.info
@@ -318104,8 +318104,6 @@
 :: antifurry.pro
 0.0.0.0 antiglare.in.net
 :: antiglare.in.net
-0.0.0.0 antigravity-hub-auto-updater-974169037036.us-central1.run.app
-:: antigravity-hub-auto-updater-974169037036.us-central1.run.app
 0.0.0.0 antiguabarbuda.ru
 :: antiguabarbuda.ru
 0.0.0.0 antiguainvestmentcitizenship.com
@@ -344120,6 +344118,8 @@
 :: assistanceverification.fr
 0.0.0.0 assistant-abonnement.fr
 :: assistant-abonnement.fr
+0.0.0.0 assistant-dra-op-dbankcloud-cn-dra.appacc-region.dbankedge.cn
+:: assistant-dra-op-dbankcloud-cn-dra.appacc-region.dbankedge.cn
 0.0.0.0 assistant.femetrics.grammarly.io
 :: assistant.femetrics.grammarly.io
 0.0.0.0 assistant.praiselimollc.com
@@ -521982,6 +521982,8 @@
 :: collector.xhtotal.com
 0.0.0.0 collector.xhwide1.com
 :: collector.xhwide1.com
+0.0.0.0 collector1-eu-central.kama.gs
+:: collector1-eu-central.kama.gs
 0.0.0.0 collector1.xhamster.com
 :: collector1.xhamster.com
 0.0.0.0 collector2.xhamster.com
@@ -617460,6 +617462,8 @@
 :: direct.medicinehorizon.co.il
 0.0.0.0 direct.nid-auth.kro.kr
 :: direct.nid-auth.kro.kr
+0.0.0.0 direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
+:: direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
 0.0.0.0 direct.wuka.co.uk
 :: direct.wuka.co.uk
 0.0.0.0 direct.xml.4armn.com
@@ -876928,6 +876932,8 @@
 :: huawei-eu.store
 0.0.0.0 huawei-hotel.com
 :: huawei-hotel.com
+0.0.0.0 huawei-image-ads-cms.grab.com
+:: huawei-image-ads-cms.grab.com
 0.0.0.0 huawei-pl.shop
 :: huawei-pl.shop
 0.0.0.0 huawei-pl.store
@@ -1196968,8 +1196974,6 @@
 :: ohtqmamilan.com
 0.0.0.0 ohttp-relay-safebrowsing-android.google.fastly-edge.com
 :: ohttp-relay-safebrowsing-android.google.fastly-edge.com
-0.0.0.0 ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
-:: ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
 0.0.0.0 ohttp.prod.via.google
 :: ohttp.prod.via.google
 0.0.0.0 ohtwiqwhxovjlqi8fcb.cfd
@@ -1225624,8 +1225628,6 @@
 :: p16-ad-site-sign-sg.ibyteimg.com
 0.0.0.0 p16-ad.byteoversea.com
 :: p16-ad.byteoversea.com
-0.0.0.0 p16-search-fe-static.tiktokcdn-us.com
-:: p16-search-fe-static.tiktokcdn-us.com
 0.0.0.0 p16-tiktokcdn-com.akamaized.net.iberostar.com
 :: p16-tiktokcdn-com.akamaized.net.iberostar.com
 0.0.0.0 p1611192-mobac01.tokyo.ocn.ne.jp
@@ -1407604,6 +1407606,8 @@
 :: sdks.stats-locations.com
 0.0.0.0 sdksaxnhxdzos.site
 :: sdksaxnhxdzos.site
+0.0.0.0 sdkserver-dra-op-dbankcloud-com-dra.region.dbankedge.cn
+:: sdkserver-dra-op-dbankcloud-com-dra.region.dbankedge.cn
 0.0.0.0 sdksm-sdksdm-dks.cfd
 :: sdksm-sdksdm-dks.cfd
 0.0.0.0 sdksp.video.qq.com
@@ -1432266,6 +1432270,8 @@
 :: sf16-telemetry-proxy-oci.tiktokcdn-us.com
 0.0.0.0 sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
 :: sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
+0.0.0.0 sf16-vod-license-multi.byteplusvod.com
+:: sf16-vod-license-multi.byteplusvod.com
 0.0.0.0 sf19.store
 :: sf19.store
 0.0.0.0 sf2723.com
@@ -1704688,6 +1704694,8 @@
 :: vrznne-launches.appsflyersdk.com
 0.0.0.0 vs-errors.eightfold.ai
 :: vs-errors.eightfold.ai
+0.0.0.0 vs-exp-afd-prod-endpoint-e3b9a0c0h0e8d6fd.b02.azurefd.net
+:: vs-exp-afd-prod-endpoint-e3b9a0c0h0e8d6fd.b02.azurefd.net
 0.0.0.0 vs.assist.247-inc.net
 :: vs.assist.247-inc.net
 0.0.0.0 vs.biz.weibo.com

@@ -1,5 +1,5 @@
-# DoH Ad Blocker - Generated on 2026-12-10T02:00:40.749882
-# Total domains: 1026032
+# DoH Ad Blocker - Generated on 2026-12-11T02:00:57.389656
+# Total domains: 1026036
 
 0--0.info
 0--4.com
@@ -159052,7 +159052,6 @@ antifraudjs.friends2follow.com
 antifrodi.it
 antifurry.pro
 antiglare.in.net
-antigravity-hub-auto-updater-974169037036.us-central1.run.app
 antiguabarbuda.ru
 antiguainvestmentcitizenship.com
 antihackpro.com
@@ -172060,6 +172059,7 @@ assistancesosh.wixsite.com
 assistancetrack.changehealthcare.com
 assistanceverification.fr
 assistant-abonnement.fr
+assistant-dra-op-dbankcloud-cn-dra.appacc-region.dbankedge.cn
 assistant.femetrics.grammarly.io
 assistant.praiselimollc.com
 assistant1.store
@@ -260991,6 +260991,7 @@ collector.xhofficial.com
 collector.xhsocial.com
 collector.xhtotal.com
 collector.xhwide1.com
+collector1-eu-central.kama.gs
 collector1.xhamster.com
 collector2.xhamster.com
 collector2c.zhihuishu.com
@@ -308730,6 +308731,7 @@ direct.e-volution.ai
 direct.juiceadv.com
 direct.medicinehorizon.co.il
 direct.nid-auth.kro.kr
+direct.quic-mix-proxy-gcpsg-v3.gcpsg.byteglb.com
 direct.wuka.co.uk
 direct.xml.4armn.com
 direct2hr.click
@@ -438464,6 +438466,7 @@ huavai-phone.shop
 huawei-cisco.com
 huawei-eu.store
 huawei-hotel.com
+huawei-image-ads-cms.grab.com
 huawei-pl.shop
 huawei-pl.store
 huawei-service.xyz
@@ -598484,7 +598487,6 @@ ohtctjiuow.com
 ohtons.net
 ohtqmamilan.com
 ohttp-relay-safebrowsing-android.google.fastly-edge.com
-ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
 ohttp.prod.via.google
 ohtwiqwhxovjlqi8fcb.cfd
 ohuda.com
@@ -612812,7 +612814,6 @@ p15z.xyz
 p16-ad-sg.ibyteimg.com
 p16-ad-site-sign-sg.ibyteimg.com
 p16-ad.byteoversea.com
-p16-search-fe-static.tiktokcdn-us.com
 p16-tiktokcdn-com.akamaized.net.iberostar.com
 p1611192-mobac01.tokyo.ocn.ne.jp
 p16j.xyz
@@ -703802,6 +703803,7 @@ sdkreport.e.qq.com
 sdks.automizely-analytics.com
 sdks.stats-locations.com
 sdksaxnhxdzos.site
+sdkserver-dra-op-dbankcloud-com-dra.region.dbankedge.cn
 sdksm-sdksdm-dks.cfd
 sdksp.video.qq.com
 sdktcy3281.top
@@ -716133,6 +716135,7 @@ sf14g.com
 sf16-static.i18n-pglstatp.com
 sf16-telemetry-proxy-oci.tiktokcdn-us.com
 sf16-telemetry-proxy-oci.tiktokcdn-us.com.edgesuite.net
+sf16-vod-license-multi.byteplusvod.com
 sf19.store
 sf2723.com
 sf3-be-pack.pglstatp-toutiao.com
@@ -852344,6 +852347,7 @@ vrzmfy.fool.com
 vrznne-cdn-settings.appsflyersdk.com
 vrznne-launches.appsflyersdk.com
 vs-errors.eightfold.ai
+vs-exp-afd-prod-endpoint-e3b9a0c0h0e8d6fd.b02.azurefd.net
 vs.assist.247-inc.net
 vs.biz.weibo.com
 vs.dmtracker.com

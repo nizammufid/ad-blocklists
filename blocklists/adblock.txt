@@ -1,4 +1,4 @@
-! DoH Ad Blocker - Generated on 2026-12-18T02:00:51.220048
+! DoH Ad Blocker - Generated on 2026-12-19T02:00:56.440382
 ! Total domains: 1026027
 
 ||0--0.info^
